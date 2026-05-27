@@ -1,0 +1,66 @@
+.base {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    border-radius: var(--radius-sm);
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    height: 44px;
+    padding: 0 20px;
+    border: 1px solid transparent;
+    white-space: nowrap;
+    transition: background-color 0.12s ease, border-color 0.12s ease, opacity 0.12s ease;
+}
+
+.base:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+}
+
+/* Dark primary — e.g. NEW STORE, Save */
+.primary {
+    background: var(--color-accent);
+    color: var(--color-accent-contrast);
+}
+.primary:not(:disabled):hover {
+    background: #262626;
+}
+
+/* Outline — e.g. SEARCH, Cancel */
+.outline {
+    background: var(--color-surface);
+    border-color: var(--color-border-strong);
+    color: var(--color-text);
+}
+.outline:not(:disabled):hover {
+    background: var(--color-nav-hover-bg);
+}
+
+/* Danger outline — e.g. Delete */
+.danger {
+    background: var(--color-surface);
+    border-color: #e2b8b8;
+    color: #b42318;
+}
+.danger:not(:disabled):hover {
+    background: #fdf3f2;
+}
+
+/* Ghost icon button — e.g. refresh */
+.icon {
+    height: 40px;
+    width: 40px;
+    padding: 0;
+    border-radius: var(--radius-sm);
+    background: transparent;
+    color: var(--color-text-muted);
+    text-transform: none;
+    letter-spacing: 0;
+}
+.icon:not(:disabled):hover {
+    background: var(--color-nav-hover-bg);
+    color: var(--color-text);
+}

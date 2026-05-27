@@ -1,0 +1,28 @@
+.page {
+    padding: 40px 40px 64px;
+}
+
+.eyebrow {
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--color-text-secondary);
+    margin-bottom: 14px;
+}
+
+.title {
+    font-size: 46px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    line-height: 1.05;
+    color: var(--color-text);
+    margin-bottom: 18px;
+}
+
+.note {
+    max-width: 620px;
+    font-size: 17px;
+    line-height: 1.5;
+    color: var(--color-text-muted);
+}

@@ -1,0 +1,45 @@
+.page {
+    padding: 28px 40px 64px;
+}
+
+.container {
+    max-width: 880px;
+}
+
+.back {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 13px;
+    color: var(--color-text-muted);
+    margin-bottom: 10px;
+}
+.back:hover {
+    color: var(--color-text);
+}
+
+.title {
+    font-size: 30px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    color: var(--color-text);
+    margin-bottom: 6px;
+}
+
+.subId {
+    font-size: 13px;
+    color: var(--color-text-faint);
+    margin-bottom: 24px;
+}
+
+.state {
+    padding: 64px 0;
+    text-align: center;
+    color: var(--color-text-muted);
+}
+
+.empty {
+    font-size: 14px;
+    color: var(--color-text-faint);
+    padding: 2px 0 6px;
+}

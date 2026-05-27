@@ -1,0 +1,24 @@
+.page {
+    padding: 36px 40px 64px;
+}
+
+.descCell {
+    font-size: 15px;
+    color: var(--color-text);
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.muted {
+    color: var(--color-text-faint);
+    font-size: 15px;
+}
+
+.idCell {
+    color: var(--color-text-muted);
+    font-size: 14px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
